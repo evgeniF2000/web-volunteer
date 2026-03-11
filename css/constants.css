@@ -1,0 +1,60 @@
+:root {
+    /* Цветовая схема - красный и зелёный (универсальная) */
+    --color-primary-red: #CE1126;
+    --color-primary-green: #00944A;
+    
+    /* Дополнительные цвета */
+    --color-white: #FFFFFF;
+    --color-black: #000000;
+    --color-gray-dark: #333333;
+    --color-gray-medium: #666666;
+    --color-gray-light: #E0E0E0;
+    --color-gray-bg: #F5F5F5;
+    
+    /* Акцентные цвета */
+    --color-accent-blue: #2196F3;
+    --color-accent-green: #4CAF50;
+    --color-accent-orange: #FF9800;
+    --color-accent-red: #F44336;
+    
+    /* Текстовые цвета */
+    --color-text-primary: var(--color-gray-dark);
+    --color-text-secondary: var(--color-gray-medium);
+    --color-text-light: var(--color-white);
+    
+    /* Фоновые цвета */
+    --color-bg-primary: var(--color-white);
+    --color-bg-secondary: var(--color-gray-bg);
+    --color-bg-accent: var(--color-primary-red);
+    
+    /* Типографика */
+    --font-primary: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --font-secondary: 'Arial', sans-serif;
+    
+    /* Размеры */
+    --spacing-xs: 5px;
+    --spacing-sm: 10px;
+    --spacing-md: 20px;
+    --spacing-lg: 30px;
+    --spacing-xl: 40px;
+    
+    /* Скругления */
+    --border-radius-sm: 4px;
+    --border-radius-md: 8px;
+    --border-radius-lg: 12px;
+    --border-radius-full: 50%;
+    
+    /* Тени */
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.15);
+    --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.2);
+    
+    /* Границы */
+    --border-width: 1px;
+    --border-style: solid;
+    
+    /* Анимации */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+}

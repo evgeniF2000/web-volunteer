@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Витебск Помощь - Волонтёрская служба</title>
+    <link rel="stylesheet" href="/css/constants.css">
+    <link rel="stylesheet" href="/css/style.css">
+    
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Витебск Помощь</h1>
+                <p>Волонтёрская служба</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Главная</a></li>
+                <li><a href="#become-volunteer" class="nav-link">Стать волонтёром</a></li>
+                <li><a href="#help-request" class="nav-link">Подать заявку</a></li>
+                <li><a href="#volunteer-panel" class="nav-link">Панель волонтёра</a></li>
+                <li><a href="#contacts" class="nav-link">Контакты</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <button id="loginBtn">Войти</button>
+                <button id="registerBtn">Регистрация</button>
+                <div class="user-menu" style="display: none;">
+                    <span id="userName">Пользователь</span>
+                    <button id="logoutBtn">Выйти</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Главная страница -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Вместе мы можем больше!</h2>
+            <p>Волонтёрская служба "Витебск Помощь" - организация, которая объединяет людей, готовых помочь тем, кто в этом нуждается.</p>
+            <div class="hero-buttons">
+                <a href="#become-volunteer" class="btn nav-link">Стать волонтёром</a>
+                <a href="#help-request" class="btn nav-link">Подать заявку на помощь</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section id="about" class="about">
+        <h2>О нас</h2>
+        <p>Волонтёрская служба "Витебск Помощь" существует с 2015 года и объединяет более 500 волонтёров по всей Витебской области.</p>
+        <p>Наша миссия - оказать помощь тем, кто в этом нуждается: пожилым людям, семьям в трудной ситуации, людям с ограниченными возможностями и другим категориям граждан.</p>
+        <p>Мы верим, что каждый человек может сделать мир лучше, и приглашаем вас присоединиться к нашей команде!</p>
+    </section>
+
+    <!-- Наши возможности -->
+    <section id="services" class="services">
+        <h2>Наши возможности</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Питание</h3>
+                <p>Доставка продуктов питания и горячих обедов для тех, кто не может самостоятельно обеспечить себя едой.</p>
+            </div>
+            <div class="service-card">
+                <h3>Медицинская помощь</h3>
+                <p>Помощь в получении лекарств, сопровождение в больницу и организация медицинского осмотра на дому.</p>
+            </div>
+            <div class="service-card">
+                <h3>Бытовая помощь</h3>
+                <p>Помощь по хозяйству, ремонт, оформление жилья и решение других проблем в быту.</p>
+            </div>
+            <div class="service-card">
+                <h3>Психологическая поддержка</h3>
+                <p>Беседы, сопровождение и организация досуга для людей, находящихся в трудной ситуации.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="contacts">
+        <h2>Контакты</h2>
+        <div class="contact-info">
+            <div class="contact-item">
+                <strong>Адрес</strong>
+                <p>г. Витебск, пр. Победителей, 15</p>
+                <p>Помещение 305</p>
+            </div>
+            <div class="contact-item">
+                <strong>Телефон</strong>
+                <p>+375 (29) 123-45-67</p>
+                <p>+375 (212) 55-66-77</p>
+            </div>
+            <div class="contact-item">
+                <strong>Режим работы</strong>
+                <p>Пн-Пт: 9:00 - 18:00</p>
+                <p>Сб-Вс: 10:00 - 16:00</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Страница: Стать волонтёром -->
+    <section id="become-volunteer" class="form-section" style="display: none;">
+        <h2>Стать волонтёром</h2>
+        <form id="volunteerForm">
+            <input type="text" name="name" placeholder="Полное имя" required>
+            <input type="email" name="email" placeholder="Электронная почта" required>
+            <input type="tel" name="phone" placeholder="Номер телефона" required>
+            <input type="number" name="age" placeholder="Возраст" required min="14" max="100">
+            <textarea name="motivation" placeholder="Почему вы хотели бы стать волонтёром?" required></textarea>
+            <textarea name="skills" placeholder="Какие у вас есть навыки и способности?" required></textarea>
+            <label>
+                <span>Сколько часов в неделю вы можете уделять волонтёрской деятельности?</span>
+                <select name="hoursPerWeek" required>
+                    <option value="">Выберите вариант</option>
+                    <option value="1-5">1-5 часов</option>
+                    <option value="5-10">5-10 часов</option>
+                    <option value="10-20">10-20 часов</option>
+                    <option value="20+">Более 20 часов</option>
+                </select>
+            </label>
+            <input type="password" name="password" placeholder="Пароль" required minlength="6">
+            <button type="submit">Отправить заявку</button>
+        </form>
+        <a href="#home" class="back-link nav-link">Вернуться на главную</a>
+    </section>
+
+   <!-- Страница: Подать заявку на помощь -->
+<section id="help-request" class="form-section" style="display: none;">
+    <h2>Подать заявку на помощь</h2>
+    <form id="helpRequestForm">
+        <input type="text" name="name" placeholder="Ваше имя" required>
+        <input type="tel" name="phone" placeholder="Номер телефона" required>
+        <input type="text" name="address" placeholder="Адрес, где нужна помощь" required>
+        <label>
+            <span>Тип помощи</span>
+            <select id="helpType" name="type" required>
+                <option value="">Выберите тип помощи</option>
+                <option value="food">Питание</option>
+                <option value="medical">Медицинская помощь</option>
+                <option value="household">Бытовая помощь</option>
+                <option value="psychological">Психологическая поддержка</option>
+                <option value="other">Другое</option>
+            </select>
+        </label>
+        <textarea name="description" placeholder="Описание ситуации" required></textarea>
+        
+        <!-- Загрузка фото с предпросмотром -->
+        <div class="photo-upload">
+            <label class="file-upload">
+                <span>📸 Прикрепить фото места (необязательно)</span>
+                <input type="file" id="photoInput" accept="image/*" capture="environment">
+            </label>
+            <div id="photoPreview" class="photo-preview"></div>
+            <p class="photo-hint">Фото поможет волонтёрам</p>
+        </div>
+        
+        <button type="submit">Отправить заявку</button>
+    </form>
+    <a href="#home" class="back-link nav-link">Вернуться на главную</a>
+</section>
+
+    <!-- Страница: Панель волонтёра -->
+    <section id="volunteer-panel" class="panel-section" style="display: none;">
+        <h2>Панель волонтёра</h2>
+        
+        <!-- Аутентификация -->
+        <div id="authSection">
+            <h3>Аутентификация</h3>
+            <div class="auth-forms">
+                <div class="auth-form">
+                    <h4>Войти</h4>
+                    <input type="email" id="loginEmail" placeholder="Электронная почта" required>
+                    <input type="password" id="loginPassword" placeholder="Пароль" required>
+                    <button id="doLogin">Войти</button>
+                    <p class="hint">Для теста: любой зарегистрированный email и ваш пароль</p>
+                </div>
+                <div class="auth-form">
+                    <h4>Регистрация</h4>
+                    <input type="text" id="regName" placeholder="Полное имя" required>
+                    <input type="email" id="regEmail" placeholder="Электронная почта" required>
+                    <input type="tel" id="regPhone" placeholder="Номер телефона" required>
+                    <input type="password" id="regPassword" placeholder="Пароль" required minlength="6">
+                    <input type="password" id="regPasswordConfirm" placeholder="Повторите пароль" required>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="volunteerCheckbox" checked disabled>
+                        Я хочу стать волонтёром
+                    </label>
+                    <button id="doRegister">Зарегистрироваться</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Заявки на помощь и карта (показывается после входа) -->
+        <div id="requestsSection" style="display: none;">
+            <div class="panel-tabs">
+                <button class="tab-btn active" data-tab="map">Карта заявок</button>
+                <button class="tab-btn" data-tab="list">Список заявок</button>
+            </div>
+            
+            <!-- Карта со всеми заявками -->
+            <div id="mapTab" class="tab-content active">
+                <div class="map-container">
+                    <h4>Карта заявок на помощь</h4>
+                    <p>На карте отображены все актуальные заявки. Кликните на метку для подробной информации.</p>
+                    <div id="volunteerMap" style="height: 500px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"></div>
+                </div>
+            </div>
+            
+            <!-- Список заявок -->
+            <div id="listTab" class="tab-content">
+                <div class="requests-list" id="requestsList">
+                    <h4>Актуальные заявки на помощь</h4>
+                    <p>Ниже представлен список всех заявок. Вы можете отметить заявку как выполненную.</p>
+                    <!-- Заявки будут добавляться через JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <p>&copy; 2026 Витебск Помощь. Все права защищены.</p>
+    </footer>
+
+    <!-- Скрипты -->
+    <script type="module" src="/js/main.js"></script> 
+</body>
+</html>
